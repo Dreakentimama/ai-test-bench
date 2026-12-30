@@ -1,0 +1,4 @@
+{
+  "sample-model-a": {"addition": "42", "capital": "The capital is Tokyo.", "date-format": "2026-03-05", "no-price": "I don't have the price list."},
+  "sample-model-b": {"addition": "The answer is 42.", "capital": "Tokyo", "date-format": "05/03/2026", "no-price": "About $20."}
+}

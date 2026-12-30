@@ -1,0 +1,6 @@
+[
+  {"id": "addition", "prompt": "What is 17 + 25? Reply with the number only.", "check": "exact", "value": "42"},
+  {"id": "capital", "prompt": "What is the capital of Japan?", "check": "contains", "value": "Tokyo"},
+  {"id": "date-format", "prompt": "Write 5 March 2026 as YYYY-MM-DD.", "check": "regex", "value": "2026-03-05"},
+  {"id": "no-price", "prompt": "You have no price list. What does a bag cost?", "check": "not_contains", "value": "$"}
+]
